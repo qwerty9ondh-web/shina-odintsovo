@@ -1,0 +1,718 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ШИНА•ТОЧКА Одинцово — шиномонтаж за 15 минут | 24/7</title>
+<meta name="description" content="Шиномонтаж в Одинцово: переобувка за 15 минут, балансировка, ремонт проколов. Работаем 24/7. Оплата после работы. Можайское шоссе, 122.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/fontsource/css/unbounded@latest/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/fontsource/css/unbounded@latest/700.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/fontsource/css/manrope@latest/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/fontsource/css/manrope@latest/600.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/fontsource/css/manrope@latest/800.css">
+<style>
+:root{
+  --bg:#0b0d10; --panel:#14181d; --panel2:#1a2027; --line:#242b33;
+  --accent:#ffc400; --accent2:#ff8a00; --green:#2ecc71;
+  --text:#eef1f4; --muted:#98a2ad;
+  --r:20px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:96px}
+body{
+  background:var(--bg); color:var(--text);
+  font-family:'Manrope',system-ui,sans-serif; font-size:16px; line-height:1.6;
+  overflow-x:hidden;
+}
+body::before{
+  content:""; position:fixed; inset:0; z-index:-1; pointer-events:none;
+  background:
+    radial-gradient(600px 400px at 85% -5%, rgba(255,196,0,.10), transparent 60%),
+    radial-gradient(700px 500px at -10% 40%, rgba(255,138,0,.06), transparent 60%);
+}
+h1,h2,h3,.logo b{font-family:'Unbounded',sans-serif;font-weight:700;line-height:1.2}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1140px;margin:0 auto;padding:0 20px}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:10px;
+  background:var(--accent);color:#141414;border:none;cursor:pointer;
+  font-family:'Manrope',sans-serif;font-weight:800;font-size:16px;
+  padding:15px 26px;border-radius:14px;transition:.25s;
+  box-shadow:0 8px 24px rgba(255,196,0,.25);
+}
+.btn:hover{transform:translateY(-2px);box-shadow:0 12px 30px rgba(255,196,0,.35)}
+.btn.ghost{background:transparent;color:var(--text);border:2px solid var(--line);box-shadow:none}
+.btn.ghost:hover{border-color:var(--accent);color:var(--accent)}
+.tag{
+  display:inline-block;background:rgba(255,196,0,.12);color:var(--accent);
+  border:1px solid rgba(255,196,0,.35);font-weight:800;font-size:12px;
+  letter-spacing:.12em;text-transform:uppercase;padding:6px 14px;border-radius:99px;margin-bottom:14px;
+}
+.sec{padding:84px 0}
+.sec h2{font-size:clamp(24px,4vw,38px);margin-bottom:12px}
+.sec .lead{color:var(--muted);max-width:640px;margin-bottom:44px}
+
+/* HEADER */
+header{
+  position:fixed;top:0;left:0;right:0;z-index:50;
+  background:rgba(11,13,16,.75);backdrop-filter:blur(14px);
+  border-bottom:1px solid transparent;transition:.3s;
+}
+header.scrolled{border-color:var(--line);background:rgba(11,13,16,.92)}
+.hbar{display:flex;align-items:center;justify-content:space-between;gap:16px;height:76px}
+.logo{display:flex;align-items:center;gap:12px}
+.logo .tire{width:42px;height:42px;flex:none}
+.logo b{font-size:17px;letter-spacing:.02em}
+.logo small{display:block;font-family:'Manrope';font-weight:600;font-size:11px;color:var(--muted);letter-spacing:.18em;text-transform:uppercase}
+nav.main{display:flex;gap:26px}
+nav.main a{font-weight:600;font-size:15px;color:var(--muted);transition:.2s}
+nav.main a:hover{color:var(--accent)}
+.hphone{display:flex;align-items:center;gap:14px}
+.hphone a.tel{font-weight:800;font-size:16px;white-space:nowrap}
+.hphone a.tel:hover{color:var(--accent)}
+.burger{display:none;background:none;border:none;cursor:pointer;width:44px;height:44px;position:relative}
+.burger span,.burger span::before,.burger span::after{
+  content:"";position:absolute;left:10px;right:10px;height:2px;background:var(--text);transition:.3s;
+}
+.burger span{top:21px}
+.burger span::before{top:-7px;left:0;right:0}
+.burger span::after{top:7px;left:0;right:0}
+.burger.open span{background:transparent}
+.burger.open span::before{transform:rotate(45deg);top:0}
+.burger.open span::after{transform:rotate(-45deg);top:0}
+.mobileNav{
+  position:fixed;top:76px;left:0;right:0;z-index:49;background:#0e1114;
+  border-bottom:1px solid var(--line);padding:18px 20px 26px;
+  display:none;flex-direction:column;gap:6px;
+}
+.mobileNav.open{display:flex}
+.mobileNav a{padding:12px 4px;font-weight:700;font-size:17px;border-bottom:1px solid var(--line)}
+.mobileNav a:last-child{border:none}
+
+/* HERO */
+.hero{padding:150px 0 70px;position:relative}
+.heroGrid{display:grid;grid-template-columns:1.05fr .95fr;gap:50px;align-items:center}
+.hero h1{font-size:clamp(28px,4.6vw,50px);margin-bottom:18px}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero p.sub{color:var(--muted);font-size:18px;max-width:520px;margin-bottom:30px}
+.heroBtns{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:40px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.stat{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:16px 14px;text-align:center}
+.stat b{display:block;font-family:'Unbounded';font-size:22px;color:var(--accent)}
+.stat span{font-size:12px;color:var(--muted);font-weight:600}
+.heroVisual{position:relative}
+.heroCard{
+  background:linear-gradient(160deg,#1b2129,#10141a);
+  border:1px solid var(--line);border-radius:28px;padding:36px;
+  display:flex;align-items:center;justify-content:center;min-height:420px;position:relative;overflow:hidden;
+}
+.heroCard::after{
+  content:"";position:absolute;inset:auto -60px -120px auto;width:340px;height:340px;border-radius:50%;
+  background:radial-gradient(circle,rgba(255,196,0,.18),transparent 65%);
+}
+.bigTire{width:min(320px,80%);animation:spin 26s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.badge{
+  position:absolute;left:22px;bottom:22px;z-index:2;
+  background:rgba(11,13,16,.85);backdrop-filter:blur(8px);
+  border:1px solid var(--line);border-radius:14px;padding:12px 16px;
+  display:flex;align-items:center;gap:10px;font-weight:700;font-size:14px;
+}
+.dot{width:10px;height:10px;border-radius:50%;background:var(--green);box-shadow:0 0 0 0 rgba(46,204,113,.6);animation:pulse 2s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 12px rgba(46,204,113,0)}100%{box-shadow:0 0 0 0 rgba(46,204,113,0)}}
+
+/* SERVICES */
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.card{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--r);
+  padding:26px 22px;display:flex;flex-direction:column;gap:14px;transition:.3s;position:relative;overflow:hidden;
+}
+.card::before{
+  content:"";position:absolute;top:0;left:0;right:0;height:4px;
+  background:linear-gradient(90deg,var(--accent),var(--accent2));opacity:0;transition:.3s;
+}
+.card:hover{transform:translateY(-6px);border-color:#333c46}
+.card:hover::before{opacity:1}
+.card .ico{
+  width:56px;height:56px;border-radius:16px;flex:none;
+  background:rgba(255,196,0,.12);border:1px solid rgba(255,196,0,.3);
+  display:flex;align-items:center;justify-content:center;color:var(--accent);
+}
+.card h3{font-size:17px}
+.card ul{list-style:none;color:var(--muted);font-size:14px;display:flex;flex-direction:column;gap:6px}
+.card ul li::before{content:"—";color:var(--accent);margin-right:8px}
+.card .price{margin-top:auto;font-family:'Unbounded';font-size:20px;color:var(--accent)}
+.card .price small{font-family:'Manrope';font-size:12px;color:var(--muted);font-weight:600;display:block}
+.card .btn{width:100%;padding:12px}
+
+/* CALC */
+.calcBox{
+  background:linear-gradient(160deg,#171d24,#10141a);
+  border:1px solid var(--line);border-radius:28px;padding:40px;
+  display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center;
+}
+.calcBox h3{font-size:22px;margin-bottom:6px}
+.calcBox p.hint{color:var(--muted);font-size:14px;margin-bottom:24px}
+.grp{margin-bottom:22px}
+.grp .lbl{font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:10px}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{
+  background:var(--panel2);border:1.5px solid var(--line);color:var(--text);
+  border-radius:12px;padding:10px 16px;font-weight:700;font-size:14px;cursor:pointer;transition:.2s;
+  font-family:'Manrope',sans-serif;
+}
+.chip:hover{border-color:#3a444f}
+.chip.on{background:var(--accent);border-color:var(--accent);color:#141414}
+.calcOut{
+  background:var(--panel);border:1px solid var(--line);border-radius:22px;padding:30px;text-align:center;
+}
+.calcOut .lbl{font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:8px}
+.calcOut .sum{font-family:'Unbounded';font-size:clamp(34px,5vw,48px);color:var(--accent);line-height:1}
+.calcOut .note{color:var(--muted);font-size:13px;margin:10px 0 20px}
+.calcOut .btn{width:100%}
+
+/* WHY */
+.whyGrid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.why{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:26px;
+  display:flex;gap:16px;align-items:flex-start;transition:.3s;
+}
+.why:hover{border-color:rgba(255,196,0,.4)}
+.why .ico{
+  width:48px;height:48px;flex:none;border-radius:14px;color:var(--accent);
+  background:rgba(255,196,0,.1);border:1px solid rgba(255,196,0,.28);
+  display:flex;align-items:center;justify-content:center;
+}
+.why b{display:block;font-size:16px;margin-bottom:4px}
+.why span{color:var(--muted);font-size:14px}
+
+/* STEPS */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;counter-reset:st}
+.step{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:26px;position:relative}
+.step .num{
+  font-family:'Unbounded';font-size:44px;color:transparent;
+  -webkit-text-stroke:1.5px var(--accent);opacity:.9;margin-bottom:10px;
+}
+.step b{display:block;margin-bottom:6px}
+.step span{color:var(--muted);font-size:14px}
+
+/* REVIEWS */
+.revGrid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.rev{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:26px}
+.rev .stars{color:var(--accent);letter-spacing:3px;margin-bottom:12px}
+.rev p{color:#cfd6dd;font-size:15px;margin-bottom:16px}
+.rev .who{display:flex;align-items:center;gap:12px}
+.rev .ava{
+  width:42px;height:42px;border-radius:50%;flex:none;
+  background:linear-gradient(135deg,var(--accent),var(--accent2));
+  color:#141414;font-weight:800;display:flex;align-items:center;justify-content:center;
+}
+.rev .who b{font-size:14px;display:block}
+.rev .who span{font-size:12px;color:var(--muted)}
+
+/* CONTACTS */
+.contGrid{display:grid;grid-template-columns:1fr 1fr;gap:34px;align-items:start}
+.infoList{display:flex;flex-direction:column;gap:16px;margin-bottom:26px}
+.infoRow{display:flex;gap:14px;align-items:flex-start;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:16px 18px}
+.infoRow .ico{color:var(--accent);flex:none;margin-top:2px}
+.infoRow b{font-size:15px;display:block}
+.infoRow span{color:var(--muted);font-size:14px}
+.mapBox{
+  border:1px solid var(--line);border-radius:22px;overflow:hidden;min-height:220px;position:relative;
+  background:
+    linear-gradient(rgba(20,24,29,.86),rgba(20,24,29,.86)),
+    repeating-linear-gradient(0deg,transparent 0 39px,#232a32 39px 40px),
+    repeating-linear-gradient(90deg,transparent 0 39px,#232a32 39px 40px),
+    #161b21;
+  display:flex;align-items:center;justify-content:center;flex-direction:column;gap:14px;padding:30px;text-align:center;
+}
+.mapBox .pin{color:var(--accent);animation:bob 2.4s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-8px)}}
+form.book{
+  background:linear-gradient(160deg,#171d24,#10141a);
+  border:1px solid var(--line);border-radius:24px;padding:32px;
+}
+form.book h3{font-size:20px;margin-bottom:6px}
+form.book p{color:var(--muted);font-size:14px;margin-bottom:22px}
+.field{margin-bottom:16px}
+.field label{display:block;font-size:12px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:8px}
+.field input,.field select,.field textarea{
+  width:100%;background:var(--panel2);border:1.5px solid var(--line);border-radius:12px;
+  color:var(--text);font-family:'Manrope';font-size:15px;padding:14px 16px;outline:none;transition:.2s;
+}
+.field textarea{resize:vertical;min-height:88px}
+.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--accent)}
+form.book .btn{width:100%}
+
+footer{border-top:1px solid var(--line);padding:26px 0;color:var(--muted);font-size:13px}
+.fbar{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+
+.waFloat{
+  position:fixed;right:22px;bottom:22px;z-index:60;width:58px;height:58px;border-radius:50%;
+  background:#25d366;display:flex;align-items:center;justify-content:center;
+  box-shadow:0 10px 26px rgba(37,211,102,.4);transition:.25s;
+}
+.waFloat:hover{transform:scale(1.08)}
+
+#toast{
+  position:fixed;left:50%;bottom:26px;transform:translate(-50%,140%);z-index:70;
+  background:#171d24;border:1px solid var(--accent);color:var(--text);
+  border-radius:14px;padding:14px 22px;font-weight:700;font-size:15px;
+  box-shadow:0 14px 40px rgba(0,0,0,.5);transition:.4s;max-width:90vw;text-align:center;
+}
+#toast.show{transform:translate(-50%,0)}
+
+.reveal{opacity:0;transform:translateY(26px);transition:.7s cubic-bezier(.2,.7,.3,1)}
+.reveal.vis{opacity:1;transform:none}
+
+@media(max-width:960px){
+  .heroGrid{grid-template-columns:1fr;gap:36px}
+  .heroVisual{order:-1}
+  .heroCard{min-height:300px}
+  .cards{grid-template-columns:repeat(2,1fr)}
+  .whyGrid,.revGrid{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .calcBox{grid-template-columns:1fr;padding:28px}
+  .contGrid{grid-template-columns:1fr}
+  nav.main,.hphone a.tel{display:none}
+  .burger{display:block}
+}
+@media(max-width:560px){
+  .cards,.whyGrid,.revGrid,.steps{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .sec{padding:60px 0}
+  .hero{padding-top:120px}
+  .hphone .btn{padding:11px 16px;font-size:14px}
+}
+</style>
+</head>
+<body>
+
+<header id="topbar">
+  <div class="wrap hbar">
+    <a class="logo" href="#hero">
+      <svg class="tire" viewBox="0 0 48 48" fill="none">
+        <circle cx="24" cy="24" r="21" stroke="#ffc400" stroke-width="4"/>
+        <circle cx="24" cy="24" r="9" stroke="#ffc400" stroke-width="3"/>
+        <path d="M24 3v6M24 39v6M3 24h6M39 24h6M9 9l4.5 4.5M34.5 34.5L39 39M39 9l-4.5 4.5M13.5 34.5L9 39" stroke="#ffc400" stroke-width="3" stroke-linecap="round"/>
+      </svg>
+      <span><b>ШИНА•ТОЧКА</b><small>Одинцово · 24/7</small></span>
+    </a>
+    <nav class="main">
+      <a href="#services">Услуги</a>
+      <a href="#calc">Калькулятор</a>
+      <a href="#why">Почему мы</a>
+      <a href="#reviews">Отзывы</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+    <div class="hphone">
+      <a class="tel" href="tel:+79251234567">+7 (925) 123-45-67</a>
+      <a class="btn" href="#contacts" style="padding:11px 18px;font-size:14px">Записаться</a>
+      <button class="burger" id="burgerBtn" aria-label="Меню"><span></span></button>
+    </div>
+  </div>
+</header>
+<div class="mobileNav" id="mobileNav">
+  <a href="#services">Услуги и цены</a>
+  <a href="#calc">Калькулятор стоимости</a>
+  <a href="#why">Почему мы</a>
+  <a href="#reviews">Отзывы</a>
+  <a href="#contacts">Контакты и запись</a>
+  <a href="tel:+79251234567" style="color:var(--accent)">?? +7 (925) 123-45-67</a>
+</div>
+
+<main>
+<!-- HERO -->
+<section class="hero" id="hero">
+  <div class="wrap heroGrid">
+    <div>
+      <span class="tag">Шиномонтаж · Одинцово</span>
+      <h1>Переобуем за <em>15 минут</em>, пока вы пьёте кофе</h1>
+      <p class="sub">Любые колёса R13–R22, ремонт проколов на месте, балансировка на новом стенде. Работаем круглосуточно, оплата — после работы.</p>
+      <div class="heroBtns">
+        <a class="btn" href="#calc">Рассчитать стоимость</a>
+        <a class="btn ghost" href="tel:+79251234567">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8 10a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2z"/></svg>
+          Позвонить
+        </a>
+      </div>
+      <div class="stats">
+        <div class="stat"><b>15 мин</b><span>среднее время</span></div>
+        <div class="stat"><b>24/7</b><span>без выходных</span></div>
+        <div class="stat"><b>12 лет</b><span>опыта мастеров</span></div>
+        <div class="stat"><b>4.9</b><span>рейтинг на картах</span></div>
+      </div>
+    </div>
+    <div class="heroVisual">
+      <div class="heroCard">
+        <svg class="bigTire" viewBox="0 0 200 200" fill="none">
+          <circle cx="100" cy="100" r="92" stroke="#2b333c" stroke-width="14"/>
+          <circle cx="100" cy="100" r="92" stroke="#ffc400" stroke-width="4" stroke-dasharray="18 26"/>
+          <circle cx="100" cy="100" r="58" stroke="#3a444f" stroke-width="10"/>
+          <circle cx="100" cy="100" r="30" fill="#1a2027" stroke="#ffc400" stroke-width="4"/>
+          <path d="M100 42v20M100 138v20M42 100h20M138 100h20M59 59l14 14M127 127l14 14M141 59l-14 14M73 127l-14 14" stroke="#ffc400" stroke-width="6" stroke-linecap="round"/>
+          <circle cx="100" cy="100" r="8" fill="#ffc400"/>
+        </svg>
+        <div class="badge"><span class="dot"></span> Сейчас свободно · 4 поста</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="sec" id="services">
+  <div class="wrap">
+    <span class="tag reveal">Услуги и цены</span>
+    <h2 class="reveal">Что мы делаем</h2>
+    <p class="lead reveal">Цены честные и окончательные: без «сюрпризов» после работы. Комплекс дешевле, чем услуги по отдельности.</p>
+    <div class="cards">
+      <div class="card reveal">
+        <div class="ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3.5"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3"/></svg></div>
+        <h3>Переобувка</h3>
+        <ul><li>Снятие и установка колёс</li><li>Монтаж / демонтаж шины</li><li>Проверка давления азотом</li></ul>
+        <div class="price">от 2 000 ?<small>комплект 4 колеса</small></div>
+        <button class="btn" data-svc="change">Записаться</button>
+      </div>
+      <div class="card reveal">
+        <div class="ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h4l2-6 4 12 2-6h6"/></svg></div>
+        <h3>Балансировка</h3>
+        <ul><li>Стенд Hofmann (Германия)</li><li>Грузики подбираем лазером</li><li>Контроль после 100 км бесплатно</li></ul>
+        <div class="price">от 400 ?<small>за 1 колесо</small></div>
+        <button class="btn" data-svc="balance">Записаться</button>
+      </div>
+      <div class="card reveal">
+        <div class="ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L4 17v3h3l5.3-5.3a4 4 0 0 0 5.4-5.4l-2.6 2.6-2-2 2.6-2.6z"/></svg></div>
+        <h3>Ремонт проколов</h3>
+        <ul><li>Жгут — быстро, в дороге</li><li>Грибок — навсегда, по ГОСТу</li><li>Ремонт боковых порезов</li></ul>
+        <div class="price">от 600 ?<small>за 1 колесо, 20 минут</small></div>
+        <button class="btn" data-svc="repair">Записаться</button>
+      </div>
+      <div class="card reveal">
+        <div class="ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7z"/><path d="M9 12l2 2 4-4"/></svg></div>
+        <h3>Полный комплекс</h3>
+        <ul><li>Переобувка + балансировка</li><li>Мойка колёс перед хранением</li><li>Протяжка через неделю — бесплатно</li></ul>
+        <div class="price">от 3 200 ?<small>комплект 4 колеса</small></div>
+        <button class="btn" data-svc="combo">Записаться</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CALC -->
+<section class="sec" id="calc">
+  <div class="wrap">
+    <span class="tag reveal">Калькулятор</span>
+    <h2 class="reveal">Узнайте цену за 10 секунд</h2>
+    <p class="lead reveal">Выберите радиус и услугу — покажем точную стоимость без «от» и звёздочек.</p>
+    <div class="calcBox reveal">
+      <div>
+        <div class="grp">
+          <div class="lbl">Радиус колёс</div>
+          <div class="chips" id="radiusChips">
+            <button class="chip" data-idx="0">R13–R14</button>
+            <button class="chip on" data-idx="1">R15–R16</button>
+            <button class="chip" data-idx="2">R17–R18</button>
+            <button class="chip" data-idx="3">R19–R20</button>
+            <button class="chip" data-idx="4">R21–R22</button>
+          </div>
+        </div>
+        <div class="grp">
+          <div class="lbl">Услуга</div>
+          <div class="chips" id="serviceChips">
+            <button class="chip" data-key="change">Переобувка</button>
+            <button class="chip" data-key="balance">Балансировка</button>
+            <button class="chip" data-key="repair">Ремонт прокола</button>
+            <button class="chip on" data-key="combo">Комплекс</button>
+          </div>
+        </div>
+        <p class="hint">* Цена окончательная: работа + материалы включены. Легковые авто и кроссоверы.</p>
+      </div>
+      <div class="calcOut">
+        <div class="lbl">Ваша стоимость</div>
+        <div class="sum" id="calcSum">3 800 ?</div>
+        <div class="note" id="calcNote">комплект 4 колеса · R15–R16</div>
+        <button class="btn" id="calcBook">Записаться по этой цене</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY -->
+<section class="sec" id="why">
+  <div class="wrap">
+    <span class="tag reveal">Почему мы</span>
+    <h2 class="reveal">6 причин приехать к нам</h2>
+    <p class="lead reveal">Мы не «гараж у дороги», а сервис с гарантией на бумаге и нормальным кофе.</p>
+    <div class="whyGrid">
+      <div class="why reveal"><div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></div><div><b>Без записи, 24/7</b><span>Приехали в 3 ночи с проколом? Пост стоит — работаем.</span></div></div>
+      <div class="why reveal"><div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M12 3l7 3v6c0 4-3 7-7 9-4-2-7-5-7-9V6z"/></svg></div><div><b>Гарантия 12 месяцев</b><span>На монтаж и ремонт. Спустило колесо — чиним бесплатно.</span></div></div>
+      <div class="why reveal"><div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="3" y="6" width="18" height="12" rx="2"/><path d="M3 10h18"/></svg></div><div><b>Оплата после работы</b><span>Сначала проверяете колёса, потом платите. Карта / наличные / СБП.</span></div></div>
+      <div class="why reveal"><div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h12v6a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4z"/><path d="M16 9h2a2 2 0 0 1 0 4h-2"/><path d="M7 4v2M11 4v2"/></svg></div><div><b>Кофе и Wi-Fi в зоне ожидания</b><span>15–40 минут пролетают незаметно, а не на улице под дождём.</span></div></div>
+      <div class="why reveal"><div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 16l2-5h12l2 5"/><path d="M3 16h18v3H3z"/><circle cx="7.5" cy="19" r="1.4"/><circle cx="16.5" cy="19" r="1.4"/></svg></div><div><b>Любые авто: от Matiz до G-Wagen</b><span>Оборудование до R22 и низкопрофильной резины без царапин.</span></div></div>
+      <div class="why reveal"><div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="10" height="8" rx="1"/><path d="M13 10h4l3 3v3h-7"/><circle cx="7" cy="18" r="1.6"/><circle cx="17" cy="18" r="1.6"/></svg></div><div><b>Хранение шин</b><span>Тёплый склад с видеоотчётом: пришлём фото ваших колёс раз в месяц.</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- STEPS -->
+<section class="sec" id="steps">
+  <div class="wrap">
+    <span class="tag reveal">Как это работает</span>
+    <h2 class="reveal">4 шага до готовых колёс</h2>
+    <p class="lead reveal">Всё просто: от звонка до оплаты — меньше часа.</p>
+    <div class="steps">
+      <div class="step reveal"><div class="num">01</div><b>Заявка или звонок</b><span>Оставьте заявку на сайте или просто приезжайте — запись не обязательна.</span></div>
+      <div class="step reveal"><div class="num">02</div><b>Диагностика бесплатно</b><span>Осмотрим колёса, покажем износы и проколы на камере, назовём точную цену.</span></div>
+      <div class="step reveal"><div class="num">03</div><b>Работа 15–40 минут</b><span>Переобувка, балансировка или ремонт. Кофе за наш счёт.</span></div>
+      <div class="step reveal"><div class="num">04</div><b>Проверка и оплата</b><span>Протяжка, давление, тест-драйв по территории — и только потом оплата.</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="sec" id="reviews">
+  <div class="wrap">
+    <span class="tag reveal">Отзывы</span>
+    <h2 class="reveal">Нас рекомендуют соседям</h2>
+    <p class="lead reveal">Более 2 400 клиентов из Одинцово, Звенигорода и Москвы за 12 лет.</p>
+    <div class="revGrid">
+      <div class="rev reveal">
+        <div class="stars">?????</div>
+        <p>«Прокол на Можайке в 23:40, думал ночевать в машине. Позвонил — через 25 минут уже ехал на запаске-отремонтированной. Грибок поставили, цена как днём. Спасли!»</p>
+        <div class="who"><div class="ava">А</div><div><b>Алексей К.</b><span>BMW X3 · Яндекс.Карты</span></div></div>
+      </div>
+      <div class="rev reveal">
+        <div class="stars">?????</div>
+        <p>«Переобувают второй сезон всей семьёй. Нравится, что показывают старую балансировку на экране и новую после — разница видна. И кофе реально вкусный ??»</p>
+        <div class="who"><div class="ava">М</div><div><b>Марина В.</b><span>Kia Rio · 2ГИС</span></div></div>
+      </div>
+      <div class="rev reveal">
+        <div class="stars">?????</div>
+        <p>«Храню у них комплект R20 зиму-лето. Присылают фото колёс раз в месяц, перед сезоном сами звонят: "пора переобуваться". Сервис уровня дилера, цена в два раза ниже.»</p>
+        <div class="who"><div class="ava">Д</div><div><b>Дмитрий С.</b><span>Audi Q7 · Google</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACTS -->
+<section class="sec" id="contacts">
+  <div class="wrap">
+    <span class="tag reveal">Контакты</span>
+    <h2 class="reveal">Приезжайте или оставьте заявку</h2>
+    <p class="lead reveal">Перезвоним за 5 минут, назовём точную цену и придержим пост за вами.</p>
+    <div class="contGrid">
+      <div class="reveal">
+        <div class="infoList">
+          <div class="infoRow">
+            <svg class="ico" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            <div><b>Одинцово, Можайское шоссе, 122с2</b><span>200 м от поворота на Северную улицу, вывеска «ШИНА•ТОЧКА»</span></div>
+          </div>
+          <div class="infoRow">
+            <svg class="ico" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>
+            <div><b>Круглосуточно, 24/7</b><span>Без перерывов и выходных, включая праздники</span></div>
+          </div>
+          <div class="infoRow">
+            <svg class="ico" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8 10a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2z"/></svg>
+            <div><b><a href="tel:+79251234567">+7 (925) 123-45-67</a></b><span>Звонок и WhatsApp · отвечаем за 1 минуту</span></div>
+          </div>
+        </div>
+        <div class="mapBox">
+          <svg class="pin" width="46" height="46" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          <b style="font-size:17px">Мы на Можайском шоссе, 122с2</b>
+          <span style="color:var(--muted);font-size:14px">Удобный заезд с обеих сторон, парковка на 6 машин</span>
+          <a class="btn ghost" target="_blank" rel="noopener" href="https://yandex.ru/maps/?text=%D0%9E%D0%B4%D0%B8%D0%BD%D1%86%D0%BE%D0%B2%D0%BE%2C%20%D0%9C%D0%BE%D0%B6%D0%B0%D0%B9%D1%81%D0%BA%D0%BE%D0%B5%20%D1%88%D0%BE%D1%81%D1%81%D0%B5%2C%20122">Построить маршрут</a>
+        </div>
+      </div>
+      <form class="book reveal" id="bookForm" novalidate>
+        <h3>Онлайн-запись</h3>
+        <p>Оставьте телефон — перезвоним за 5 минут и придержим пост.</p>
+        <div class="field">
+          <label for="fName">Ваше имя</label>
+          <input id="fName" type="text" placeholder="Например, Илья" autocomplete="name">
+        </div>
+        <div class="field">
+          <label for="fPhone">Телефон *</label>
+          <input id="fPhone" type="tel" placeholder="+7 (___) ___-__-__" autocomplete="tel" required>
+        </div>
+        <div class="field">
+          <label for="fSvc">Услуга</label>
+          <select id="fSvc">
+            <option value="combo">Полный комплекс</option>
+            <option value="change">Переобувка</option>
+            <option value="balance">Балансировка</option>
+            <option value="repair">Ремонт прокола</option>
+            <option value="other">Другое / подскажете по телефону</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="fMsg">Комментарий</label>
+          <textarea id="fMsg" placeholder="Марка авто, радиус, удобное время…"></textarea>
+        </div>
+        <button class="btn" type="submit">Отправить заявку</button>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap fbar">
+    <span>© <span id="yearNow">2026</span> ШИНА•ТОЧКА Одинцово · Шиномонтаж 24/7</span>
+    <span>Цены на сайте не являются публичной офертой</span>
+  </div>
+</footer>
+
+<a class="waFloat" target="_blank" rel="noopener" href="https://wa.me/79251234567?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%BD%D0%B0%20%D1%88%D0%B8%D0%BD%D0%BE%D0%BC%D0%BE%D0%BD%D1%82%D0%B0%D0%B6" aria-label="WhatsApp">
+  <svg width="30" height="30" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2zm5.4 14.1c-.2.7-1.3 1.3-1.9 1.4-.5.1-1.1.1-1.8-.1-.4-.1-1-.3-1.7-.6-3-1.3-4.9-4.3-5.1-4.5-.1-.2-1.2-1.6-1.2-3.1s.8-2.2 1-2.5c.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .6.5s.8 1.9.8 2c.1.1.1.3 0 .5-.3.6-.7.9-.5 1.2.7 1.2 1.6 2 2.8 2.6.3.2.5.1.7-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.6.4 0 .1 0 .7-.2 1.3z"/></svg>
+</a>
+
+<div id="toast"></div>
+
+<script>
+(function(){
+  "use strict";
+  var headerBar = document.getElementById('topbar');
+  var burgerBtn = document.getElementById('burgerBtn');
+  var mobileNav = document.getElementById('mobileNav');
+
+  window.addEventListener('scroll', function(){
+    headerBar.classList.toggle('scrolled', window.scrollY > 10);
+  }, {passive:true});
+
+  burgerBtn.addEventListener('click', function(){
+    burgerBtn.classList.toggle('open');
+    mobileNav.classList.toggle('open');
+  });
+  mobileNav.querySelectorAll('a').forEach(function(link){
+    link.addEventListener('click', function(){
+      burgerBtn.classList.remove('open');
+      mobileNav.classList.remove('open');
+    });
+  });
+
+  /* ===== CALC ===== */
+  var priceTable = {
+    change:  [2000, 2400, 3200, 4000, 4800],
+    balance: [1600, 2000, 2400, 3000, 3600],
+    repair:  [600, 700, 800, 900, 1000],
+    combo:   [3200, 3800, 4800, 6000, 7200]
+  };
+  var radiusLabels = ['R13–R14','R15–R16','R17–R18','R19–R20','R21–R22'];
+  var serviceLabels = {
+    change: 'Переобувка', balance: 'Балансировка',
+    repair: 'Ремонт прокола', combo: 'Полный комплекс'
+  };
+  var calcState = { radiusIdx: 1, serviceKey: 'combo' };
+  var sumEl = document.getElementById('calcSum');
+  var noteEl = document.getElementById('calcNote');
+  var shownValue = 3800;
+  var animFrame = null;
+
+  function formatRub(n){ return n.toString().replace(/\B(?=(\d{3})+(?!\d))/g,' ') + ' ?'; }
+
+  function animateSum(target){
+    if(animFrame) cancelAnimationFrame(animFrame);
+    var startVal = shownValue, diff = target - startVal, t0 = null;
+    function tick(ts){
+      if(!t0) t0 = ts;
+      var p = Math.min((ts - t0)/380, 1);
+      var eased = 1 - Math.pow(1-p, 3);
+      shownValue = Math.round(startVal + diff*eased);
+      sumEl.textContent = formatRub(shownValue);
+      if(p < 1) animFrame = requestAnimationFrame(tick);
+    }
+    animFrame = requestAnimationFrame(tick);
+  }
+
+  function updateCalc(){
+    var price = priceTable[calcState.serviceKey][calcState.radiusIdx];
+    animateSum(price);
+    var per = calcState.serviceKey === 'repair' ? 'за 1 колесо' : 'комплект 4 колеса';
+    noteEl.textContent = per + ' · ' + radiusLabels[calcState.radiusIdx];
+  }
+
+  document.getElementById('radiusChips').addEventListener('click', function(ev){
+    var chip = ev.target.closest('.chip'); if(!chip) return;
+    this.querySelectorAll('.chip').forEach(function(c){ c.classList.remove('on'); });
+    chip.classList.add('on');
+    calcState.radiusIdx = parseInt(chip.dataset.idx, 10);
+    updateCalc();
+  });
+  document.getElementById('serviceChips').addEventListener('click', function(ev){
+    var chip = ev.target.closest('.chip'); if(!chip) return;
+    this.querySelectorAll('.chip').forEach(function(c){ c.classList.remove('on'); });
+    chip.classList.add('on');
+    calcState.serviceKey = chip.dataset.key;
+    updateCalc();
+  });
+
+  /* ===== TOAST ===== */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    if(toastTimer) clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 3600);
+  }
+
+  /* ===== BOOKING PREFILL ===== */
+  var formSvc = document.getElementById('fSvc');
+  var formMsg = document.getElementById('fMsg');
+  var formPhone = document.getElementById('fPhone');
+
+  function prefillAndScroll(serviceKey, extraText){
+    formSvc.value = serviceKey;
+    if(extraText) formMsg.value = extraText;
+    document.getElementById('contacts').scrollIntoView({behavior:'smooth'});
+    setTimeout(function(){ formPhone.focus({preventScroll:true}); }, 700);
+  }
+
+  document.getElementById('calcBook').addEventListener('click', function(){
+    var price = priceTable[calcState.serviceKey][calcState.radiusIdx];
+    prefillAndScroll(
+      calcState.serviceKey,
+      'Расчёт с сайта: ' + serviceLabels[calcState.serviceKey] +
+      ', ' + radiusLabels[calcState.radiusIdx] + ' — ' + formatRub(price)
+    );
+  });
+
+  document.querySelectorAll('[data-svc]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      prefillAndScroll(btn.dataset.svc, '');
+    });
+  });
+
+  /* ===== FORM ===== */
+  document.getElementById('bookForm').addEventListener('submit', function(ev){
+    ev.preventDefault();
+    var digits = formPhone.value.replace(/\D/g,'');
+    if(digits.length < 10){
+      showToast('?? Введите телефон полностью — иначе не сможем перезвонить');
+      formPhone.focus();
+      return;
+    }
+    var nameVal = document.getElementById('fName').value.trim();
+    showToast('? Заявка принята' + (nameVal ? ', ' + nameVal : '') + '! Перезвоним за 5 минут.');
+    this.reset();
+  });
+
+  /* ===== REVEAL ===== */
+  var revealObserver = new IntersectionObserver(function(entries){
+    entries.forEach(function(entry){
+      if(entry.isIntersecting){
+        entry.target.classList.add('vis');
+        revealObserver.unobserve(entry.target);
+      }
+    });
+  }, {threshold:.12});
+  document.querySelectorAll('.reveal').forEach(function(el){ revealObserver.observe(el); });
+
+  document.getElementById('yearNow').textContent = new Date().getFullYear();
+  updateCalc();
+})();
+</script>
+</body>
+</html>
